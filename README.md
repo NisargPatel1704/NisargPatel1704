@@ -1,137 +1,34 @@
+<h1 align="center">Hi, I’m Nisarg Patel 👋</h1>
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=3000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi+👋+I'm+Nisarg+Patel;AI+%7C+Cybersecurity+%7C+Python+Developer;Building+Real-World+Security+and+AI+Systems;Always+Learning+New+Technologies" />
+  <strong>Python developer</strong> focused on network security, applied AI and web apps.
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/xT0xeJpnrWC4XWblEk/giphy.gif" width="220"/>
+  <a href="https://www.linkedin.com/in/nisarg-patel-870073217">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:nisargpatel24880@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://github.com/NisargPatel1704/portfolio">Portfolio source</a>
 </p>
 
-<h1 align="center">Nisarg Patel</h1>
+## Selected projects
 
-<p align="center">
-AI & Cybersecurity Developer | Python Engineer | Building Intelligent Systems
-</p>
+### [EntroGuard](https://github.com/NisargPatel1704/EntroGuard) · Network anomaly detection
 
-<p align="center">
-  <a href="https://github.com/NisargPatel1704">
-    <img src="https://img.shields.io/badge/GitHub-NisargPatel1704-181717?logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/nisarg-patel-870073217">
-    <img src="https://img.shields.io/badge/LinkedIn-NisargPatel-0A66C2?logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:nisargpatel24880@gmail.com">
-    <img src="https://img.shields.io/badge/Email-nisargpatel24880@gmail.com-D14836?logo=gmail&logoColor=white"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=NisargPatel1704&label=Profile%20Views&color=blue&style=flat"/>
-</p>
+Every five seconds, an ESP32 sends traffic statistics to a Raspberry Pi 4. The Pi uses Shannon entropy and XGBoost to flag anomalies for review in Streamlit. [System&nbsp;architecture&nbsp;→](https://github.com/NisargPatel1704/EntroGuard#-system-architecture)
+
+### [Memory AI](https://github.com/NisargPatel1704/my-memory-ai) · Personal chat assistant
+
+Tell it `remember that my deadline is Friday`, then ask `When is my deadline?` The FastAPI backend retrieves the matching fact from PostgreSQL and passes it to the language model. [Retrieval&nbsp;logic&nbsp;→](https://github.com/NisargPatel1704/my-memory-ai/blob/main/app/ai_core.py)
+
+### [InsightFlow](https://github.com/NisargPatel1704/InsightFlow) · Business analytics
+
+Shop owners can compare sales, spot low stock and find overdue invoices in one Flask dashboard. [Dashboard&nbsp;screenshots&nbsp;→](https://github.com/NisargPatel1704/InsightFlow#-screenshots)
 
 ---
 
-# 🚀 About Me
+**Tools I use** &nbsp; `Python` `Django` `FastAPI` `Flask` `PostgreSQL` `Docker` `Linux`
 
-- 🔭 Building **AI-powered cybersecurity systems**
-- 🧠 Developing **machine learning security tools**
-- ⚡ Creating **high-performance Python backends**
-- 🔐 Exploring **network security & anomaly detection**
-- 🌍 Passionate about **open-source and real-world projects**
-
----
-
-# 🧠 Current Projects
-
-## 🛡️ EntroGuard – AI Intrusion Detection System
-Entropy-based anomaly detection system designed for **real-time network security monitoring**.
-
-Features:
-- Real-time packet analysis  
-- Entropy deviation detection  
-- Machine learning anomaly classification  
-- Streamlit dashboard with ROC and confusion matrix analysis  
-
----
-
-## 🤖 Memory AI
-AI assistant capable of maintaining **long-term contextual memory** for conversations and workflows.
-
-Tech:
-- Python  
-- LLM integration  
-- Vector memory storage  
-
----
-
-## 🔐 Cybersecurity Toolkit
-Collection of Python tools for **security testing and automation**.
-
-Includes:
-- Network scanners  
-- Log analyzers  
-- Security monitoring utilities  
-
----
-
-# 💻 Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,fastapi,django,postgres,docker,git,linux,js,html,css"/>
-</p>
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=NisargPatel1704&show_icons=true&theme=radical&count_private=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NisargPatel1704&layout=compact&theme=radical"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=NisargPatel1704&theme=radical"/>
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NisargPatel1704&theme=react-dark"/>
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-![Snake animation](https://github.com/NisargPatel1704/NisargPatel1704/blob/output/github-contribution-grid-snake.svg)
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-<a href="https://www.linkedin.com/in/nisarg-patel-870073217">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:nisargpatel24880@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white"/>
-</a>
-
-</p>
-
-# 🎯 Goals
-
-- Build **AI-powered cybersecurity platforms**
-- Contribute to **open-source security tools**
-- Learn **Cloud infrastructure & DevSecOps**
-- Publish **technical blogs and research projects**
-
-“ > Code is like humor. When you have to explain it, it’s bad.” – Cory House
-
-<p align="center"> ⚡ Built with passion for technology by Nisarg Patel </p> 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/NisargPatel1704/NisargPatel1704/raw/refs/heads/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://github.com/NisargPatel1704/NisargPatel1704/raw/refs/heads/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake tracing my GitHub contributions">
+</picture>
